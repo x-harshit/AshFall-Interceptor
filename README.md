@@ -61,7 +61,7 @@ pip install pygame
 **3. Run the game**
 
 ```bash
-python highway_gunner (1).py
+python pystar.py
 ```
 
 ## 🗺️ Development Roadmap
